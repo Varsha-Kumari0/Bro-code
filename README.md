@@ -1,13 +1,13 @@
-![logo](https://github.com/slumio/Bro-code/blob/main/client/src/assets/logo.svg)
+![logo](https://github.com/Varsha-Kumari0/Bro-code/blob/main/client/src/assets/logo.svg)
 
 A collaborative, real-time code editor where users can seamlessly code together. It provides a platform for multiple users to enter a room, share a unique room ID, and collaborate on code simultaneously.
 
-![GitHub contributors](https://img.shields.io/github/contributors/slumio/Bro-code?style=for-the-badge&color=48bf21)
-![GitHub Repo stars](https://img.shields.io/github/stars/slumio/Bro-code?style=for-the-badge)
-![GitHub issues](https://img.shields.io/github/issues/slumio/Bro-code?style=for-the-badge&color=d7af2d)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/slumio/Bro-code?style=for-the-badge&color=f47373)
-![GitHub License](https://img.shields.io/github/license/slumio/Bro-code?style=for-the-badge&color=e67234)
-![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fslumio%2FBro-code&label=Repo%20Views&countColor=%2337d67a&labelStyle=upper)
+![GitHub contributors](https://img.shields.io/github/contributors/Varsha-Kumari0/Bro-code?style=for-the-badge&color=48bf21)
+![GitHub Repo stars](https://img.shields.io/github/stars/Varsha-Kumari0/Bro-code?style=for-the-badge)
+![GitHub issues](https://img.shields.io/github/issues/Varsha-Kumari0/Bro-code?style=for-the-badge&color=d7af2d)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/Varsha-Kumari0/Bro-code?style=for-the-badge&color=f47373)
+![GitHub License](https://img.shields.io/github/license/Varsha-Kumari0/Bro-code?style=for-the-badge&color=e67234)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FVarsha-Kumari0%2FBro-code&label=Repo%20Views&countColor=%2337d67a&labelStyle=upper)
 
 
 ## 🔮 Features
@@ -86,40 +86,6 @@ A collaborative, real-time code editor where users can seamlessly code together.
    npm run dev
    ```
 6. **Access the application:**
-   ```bash
-   http://localhost:5173/
-   ```
-### Method 2: Docker Installation
-
-1. **Install Docker Desktop:**
-
-   - Download and install **Docker Desktop** from [Docker’s official website](https://www.docker.com/products/docker-desktop/).
-   - Verify installation:
-     ```bash
-     docker --version
-     ```
-
-2. **Pull Docker Images:**
-
-   ```bash
-   # Pull Backend Image
-   docker pull slumio/Bro-code-server:latest
-
-   # Pull Frontend Image
-   docker pull slumio/Bro-code-client:latest
-   ```
-
-3. **Run Docker Containers:**
-
-   ```bash
-   # Run Backend Container (Port 3000)
-   docker run -d -p 3000:3000 --name Bro-code-server slumio/Bro-code-server:latest
-
-   # Run Frontend Container (Port 5173)
-   docker run -d -p 5173:5173 --name Bro-code-client slumio/Bro-code-client:latest
-   ```
-
-4. **Access the application:**
    ```bash
    http://localhost:5173/
    ```
